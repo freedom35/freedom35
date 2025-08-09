@@ -1,4 +1,4 @@
-# Hello, World!
+# Hello, What's Happening...
 This is where I keep my personal projects.  
 
 ## Open Source
@@ -10,10 +10,9 @@ The source code for the following projects can be be found here on GitHub.
 |[Backup Utility](https://github.com/freedom35/backup-util-dotnet-core)|Cross-platform command line app written in C#.|
 |[SQLite to Markdown App](https://github.com/freedom35/python-sqlite-to-markdown)|Python app to export SQLite query results to a markdown file.|
 
-
 ## Closed Source
 The source code for the following project is not publicly available, but you can check out the released version.
 
 |Project|Description|
 |:----|:----|
-|[That Golf Project](https://www.thatgolfproject.com)|ASP.NET Core web app to track the clubs played by the world's best golfers.|
+|[That Golf Project](https://www.thatgolfproject.com)|ASP.NET Core web app to track the golf clubs played by the world's best golfers.|
