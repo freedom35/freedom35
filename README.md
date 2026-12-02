@@ -16,4 +16,3 @@ The source code for the following projects is not publicly available, but you ca
 |Project|Description|
 |:----|:----|
 |[That Golf Project](https://www.thatgolfproject.com)|ASP.NET Core web app to track the golf clubs played by the world's best golfers.|
-|[View Coaches](https://www.viewcoaches.com)|ASP.NET Core web app to support the visibility of mental health coaches.|
